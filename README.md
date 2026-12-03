@@ -13,7 +13,7 @@ The 10,000 US employers with the most certified H-1B labor condition application
 | Employers | 10,000 |
 | Certified H-1B cases | 1,667,539 |
 | Certified PERM cases | 270,414 |
-| States and territories | 53 |
+| States and territories | 52 |
 | Cities | 1,547 |
 | Median of employer median offered wages | $106,499 |
 | Fewest certified H-1B cases in the top 10,000 | 23 |
