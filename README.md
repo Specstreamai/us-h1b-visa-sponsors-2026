@@ -4,26 +4,26 @@
 
 SpecStream, the live web data engine.
 
-The 10,000 US employers with the most certified H-1B labor condition applications from fiscal year 2023 through fiscal year 2026 (decisions to September 30, 2026), with city and state, certified H-1B and PERM green card cases, positions requested, denials and withdrawals, top job titles, SOC occupations, median offered wage and wage range, and the Department of Labor disclosure file each count comes from. Together they hold 1,667,539 certified H-1B cases and 270,414 certified PERM cases. Recruiters, immigration teams, job seekers, staffing firms and compensation analysts use it to see who sponsors, for which roles, at what pay.
+The 10,000 US employers with the most certified H-1B labor condition applications from fiscal year 2023 through fiscal year 2026 (decisions to September 30, 2026), with city and state, certified H-1B and PERM green card cases, positions requested, denials and withdrawals, top job titles, SOC occupations, median offered wage and wage range, and the Department of Labor disclosure file each count comes from. Together they hold 1,728,143 certified H-1B cases and 285,343 certified PERM cases. Recruiters, immigration teams, job seekers, staffing firms and compensation analysts use it to see who sponsors, for which roles, at what pay.
 
 ## In numbers
 
 | | |
 |---|---|
 | Employers | 10,000 |
-| Certified H-1B cases | 1,667,539 |
-| Certified PERM cases | 270,414 |
+| Certified H-1B cases | 1,728,143 |
+| Certified PERM cases | 285,343 |
 | States and territories | 52 |
-| Cities | 1,547 |
+| Cities | 1,552 |
 | Median of employer median offered wages | $106,499 |
-| Fewest certified H-1B cases in the top 10,000 | 23 |
+| Fewest certified H-1B cases in the top 10,000 | 24 |
 
 ## What the data shows
 
-* Amazon.com Services LLC leads with 47,658 certified H-1B cases; the top 10 employers hold 18.6% of all cases here.
-* CA employers hold 20.5% of the cases.
-* 1,570 employers offer a median wage of $150,000 or more.
-* 15-1252 Software Developers is the first listed occupation for 5,428 employers.
+* Amazon.com Services LLC leads with 47,658 certified H-1B cases; the top 10 employers hold 17.9% of all cases here.
+* CA employers hold 20.8% of the cases.
+* 1,577 employers offer a median wage of $150,000 or more.
+* 15-1252 Software Developers is the first listed occupation for 5,419 employers.
 * Top employers by certified H-1B cases: Amazon.com Services LLC 47,658; Cognizant Technology Solutions US Corp 42,406; Ernst & Young U.S. LLP 37,317; Google LLC 36,523; Microsoft Corporation 32,746.
 
 ## Columns
