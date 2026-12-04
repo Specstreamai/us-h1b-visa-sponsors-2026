@@ -52,3 +52,12 @@ The 10,000 US employers with the most certified H-1B labor condition application
 Department of Labor Office of Foreign Labor Certification LCA and PERM disclosure data, a US government work. Employer tax IDs, every person's name (workers, attorneys, preparers), email and phone are left out; employers are companies and institutions only. This sample is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
 
 Also on Hugging Face: https://huggingface.co/datasets/SpecStreamAI/us-h1b-visa-sponsors-2026 and Kaggle: https://www.kaggle.com/datasets/specstream/us-h1b-visa-sponsors-2026
+
+## Related data and plans
+
+* Open samples with DOIs: [UK new companies 2026](https://zenodo.org/records/24810777), [industrial manufacturers in 45 countries](https://zenodo.org/records/24808956) and [chain store locations across 11 countries](https://zenodo.org/records/24814024)
+* API reference, quickstarts and the MCP server: [specstream.ai/docs](https://specstream.ai/docs)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
